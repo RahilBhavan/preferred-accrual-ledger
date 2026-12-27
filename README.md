@@ -114,3 +114,9 @@ The snapshot preserves 45 attributed source bodies: primary SEC filings/declarat
 [MIT](LICENSE). The license covers this project's code only. Third-party filings/data retain their owners' rights.
 
 Part of [Rahil Bhavan's projects](https://github.com/RahilBhavan).
+
+## December filing update
+
+`python -m ledger.daily_tables` exports per-share declaration events as JSONL, separately from the historical entitlement replay. It reads the [filing tables](provenance/daily-tables.json) for November and December 2026 and January 2027, including the December quarterly declarations. The [October 28 amendment](https://www.sec.gov/Archives/edgar/data/1050446/000119312526437776/mstr-20261028.htm) supplies the November daily regime and supersedes the conditional November 15 payment. Use this file separately to avoid double counting historical November scenarios.
+
+Amounts and dates are declared terms. Each payment remains unverified until reconciled to actual settlement evidence. STRE amounts are euros. Other instruments use dollars. Share counts and aggregate cash paid cannot be inferred from the calendar.
